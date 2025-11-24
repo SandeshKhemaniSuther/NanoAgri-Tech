@@ -72,7 +72,7 @@ Steps
 
 Clone the repository:
 
-git clone [https://github.com/your-username/agrinano-website.git](https://github.com/your-username/agrinano-website.git)
+git clone [https://github.com/your-username/agrinano-website.git](https://github.com/SandeshKhemaniSuther/NanoAgri-Tech.git))
 cd agrinano-website
 
 
